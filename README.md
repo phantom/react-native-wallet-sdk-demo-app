@@ -36,3 +36,11 @@ Check out the following files to see how the polyfills are configured:
 - [`metro.config.js`](./metro.config.js)
 - [`babel.config.js`](./babel.config.js) 
 - [`src/setupPolyfill.ts`](./src/setupPolyfill.ts)
+
+---
+
+## Haiku
+
+*Phantom guards the key*
+*React Native signs the chain*
+*Crypto flows like breath*
